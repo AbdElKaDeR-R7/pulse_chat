@@ -1,0 +1,10 @@
+{
+  "name": "PulseChat",
+  "short_name": "PulseChat",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F5F7F8",
+  "theme_color": "#0E7C7B",
+  "description": "Real-time Flutter Chat App backed by Firebase and live APIs.",
+  "orientation": "portrait-primary"
+}
